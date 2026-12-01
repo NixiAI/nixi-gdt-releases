@@ -1,14 +1,14 @@
 {
-  "minSupportedVersion": "1.0.0",
+  "releasedAtUtc": "2026-12-01T10:43:51Z",
+  "msiSha256": "2e895708ee1bd4a18f8589f234582bc99e6f987acba02701f601e621c5a533f5",
   "rolloutPercent": 100,
-  "msiSha256": "62350fc4f88396ea7ffec8562e95ca292c075a47772d9c8ce90bead0342d395b",
-  "latestVersion": "1.3.2",
-  "msiSizeBytes": 46858360,
-  "criticalSecurityUpdate": false,
+  "minSupportedVersion": "1.0.0",
+  "releaseNotesUrl": "https://github.com/NixiAI/nixi-gdt-releases/releases/tag/windows-v1.3.3",
   "releaseNotes": "See the GitHub Release page for the full change list.",
-  "releasedAtUtc": "2026-10-26T10:07:51Z",
-  "releaseNotesUrl": "https://github.com/NixiAI/nixi-gdt-releases/releases/tag/windows-v1.3.2",
-  "msiUrl": "https://github.com/NixiAI/nixi-gdt-releases/releases/download/windows-v1.3.2/NixiGdtConnector-1.3.2.msi",
-  "signature": "L3u/6LJUlbsPAuDuS+uPPy68VnaOEkJavYmTK5nKJvt2XtBpTSdToiuUtnCYBwJbW4ecYaGUc8ILbFrUSQjBAg==",
+  "latestVersion": "1.3.3",
+  "msiSizeBytes": 46899344,
+  "criticalSecurityUpdate": false,
+  "msiUrl": "https://github.com/NixiAI/nixi-gdt-releases/releases/download/windows-v1.3.3/NixiGdtConnector-1.3.3.msi",
+  "signature": "OcqHUUkOjEVXGNBfsKY2A+/On6ORzbqwAcBLizpSauobK2YSIWhpJTa0eWDf1SpHa50JrDhMwkcHxXEQpTqyDQ==",
   "signatureAlgorithm": "Ed25519"
 }
